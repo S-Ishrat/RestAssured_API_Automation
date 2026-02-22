@@ -1,7 +1,9 @@
+package controller;
+
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
+import models.TransactionModel;
 
-import java.io.FileInputStream;
 import java.io.IOException;
 import java.util.Properties;
 

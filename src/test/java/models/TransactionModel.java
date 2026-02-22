@@ -1,3 +1,5 @@
+package models;
+
 public class TransactionModel
 {
     private String from_account;

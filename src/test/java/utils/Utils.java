@@ -1,5 +1,6 @@
-import com.fasterxml.jackson.databind.util.JSONPObject;
-import groovy.json.JsonParser;
+package utils;
+
+import models.UserModel;
 import org.apache.commons.configuration.ConfigurationException;
 import org.apache.commons.configuration.PropertiesConfiguration;
 import org.json.simple.JSONArray;

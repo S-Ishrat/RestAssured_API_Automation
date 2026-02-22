@@ -1,18 +1,17 @@
-import io.restassured.RestAssured;
-import io.restassured.path.json.JsonPath;
-import io.restassured.response.Response;
-import org.apache.commons.configuration.ConfigurationException;
-import org.junit.jupiter.api.Test;
+package controller;
 
-import java.io.FileInputStream;
-import java.io.FileNotFoundException;
+import io.restassured.RestAssured;
+import io.restassured.response.Response;
+import models.UserModel;
+import org.apache.commons.configuration.ConfigurationException;
+
 import java.io.IOException;
 import java.util.Properties;
 
 import static io.restassured.RestAssured.given;
 
 public class UserController {
-   // public class UserController {
+   // public class controller.UserController {
         Properties prop;
         public UserController(Properties prop){
             this.prop=prop;

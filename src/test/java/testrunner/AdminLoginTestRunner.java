@@ -1,10 +1,16 @@
+package testrunner;
+
+import config.Setup;
+import controller.UserController;
 import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
+import models.UserModel;
 import org.apache.commons.configuration.ConfigurationException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
+import utils.Utils;
 
-public class AdminLoginTestRunner extends Setup{
+public class AdminLoginTestRunner extends Setup {
     @Test
     public void adminlogin() throws ConfigurationException {
         UserController userController=new UserController(prop);
